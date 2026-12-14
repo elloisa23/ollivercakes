@@ -1,0 +1,320 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Olliver Cakes</title>
+<meta name="claude:search" content="Site mobile de uma confeitaria premium de bolos autorais e cakes em buttercream em Imperatriz, Maranhão. Carrossel de fotos dos bolos, apresentação do confeiteiro e botão de orçamento pelo WhatsApp. Visual em marrom chocolate com detalhes dourados.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap">
+<style>
+/* Layout: página única mobile-first; carrossel central com vizinhos aparecendo nas laterais. Marrom chocolate + ouro. */
+:root{
+  --cacau:#2a1810;
+  --cacau-fundo:#1e110a;
+  --mocha:#4a2c1c;
+  --caramelo:#8a5a3b;
+  --creme:#f3e6d3;
+  --ouro:#d4af6a;
+  --ouro-claro:#f0d896;
+  --ouro-escuro:#a8803a;
+  --zap:#25d366;
+  --display:"Cormorant Garamond",Georgia,serif;
+  --texto:"Jost","Helvetica Neue",Arial,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--cacau-fundo);color:var(--creme);
+  font-family:var(--texto);font-weight:300;font-size:16px;line-height:1.65;
+  padding-left:max(0px,env(safe-area-inset-left,0px));padding-right:max(0px,env(safe-area-inset-right,0px));
+  overflow-x:hidden;
+}
+.wrap{padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px));max-width:640px;margin:0 auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:500;margin:0;text-wrap:balance}
+.rotulo{font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--ouro);font-weight:400}
+.ouro{background:linear-gradient(100deg,var(--ouro-escuro),var(--ouro-claro) 40%,var(--ouro) 55%,var(--ouro-escuro));-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%}
+.filete{height:1px;border:0;margin:0;background:linear-gradient(90deg,transparent,var(--ouro),transparent)}
+
+/* topo */
+.topo{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(30,17,10,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(212,175,106,.25)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--cacau-fundo)}
+.topo nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:12px}
+.marca{font-family:var(--display);font-size:1.1rem;letter-spacing:.12em;white-space:nowrap;text-decoration:none;font-weight:600}
+.marca{display:inline-flex;align-items:center;gap:8px}.logo{width:38px;height:38px;flex:none;border-radius:10px;object-fit:cover;border:1px solid rgba(212,175,106,.55)}.topo nav{gap:8px}.topo ul{display:flex;gap:12px;list-style:none;margin:0;padding:0}
+.topo ul a{text-decoration:none;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--creme);opacity:.85;padding:6px 0;border-bottom:1px solid transparent}
+.topo ul a:hover,.topo ul a:focus-visible{border-color:var(--ouro);color:var(--ouro-claro)}
+
+/* hero */
+.hero{
+  margin-top:calc(-1 * env(safe-area-inset-top,0px));
+  padding-top:calc(env(safe-area-inset-top,0px) + 1.8rem);padding-bottom:2.4rem;text-align:center;
+  background:radial-gradient(ellipse at 50% 0%,rgba(212,175,106,.18),transparent 60%),linear-gradient(180deg,var(--mocha),var(--cacau-fundo));
+}
+.hero .rotulo{display:block;margin-bottom:1.1rem}
+.hero h1{font-size:clamp(2.8rem,13vw,4.4rem);line-height:.95;letter-spacing:.06em;font-weight:600;animation:brilho 6s ease-in-out infinite}
+.hero .sub{font-family:var(--display);font-style:italic;font-size:1.35rem;margin:.9rem 0 0;color:var(--ouro-claro)}
+.hero p.desc{margin:.6rem auto 0;max-width:34ch;font-size:.9rem;opacity:.88}
+.local{display:inline-flex;align-items:center;gap:8px;margin-top:1.4rem;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ouro)}
+.local::before,.local::after{content:"";width:28px;height:1px;background:var(--ouro)}
+@keyframes brilho{0%,100%{background-position:0% 0}50%{background-position:100% 0}}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 28px;border-radius:999px;text-decoration:none;font-weight:500;letter-spacing:.08em;font-size:.9rem;text-transform:uppercase;transition:transform .2s,box-shadow .2s}
+.btn:focus-visible,.seta:focus-visible,.topo a:focus-visible{outline:2px solid var(--ouro-claro);outline-offset:3px}
+.btn-ouro{background:linear-gradient(135deg,var(--ouro-claro),var(--ouro) 50%,var(--ouro-escuro));color:var(--cacau);box-shadow:0 6px 22px rgba(212,175,106,.28)}
+.btn-ouro:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(212,175,106,.4)}
+.hero .btn{margin-top:1.2rem}.hero .trilho{margin-top:0}.nota{max-width:32ch;margin:.2rem auto 0;font-size:.92rem;opacity:.9}
+
+/* seções */
+section{padding-block:3.6rem}
+.cab{text-align:center;margin-bottom:2rem}
+.cab h2{font-size:2.3rem;line-height:1.1;margin-top:.5rem}
+
+/* carrossel */
+.galeria{padding-block:3.6rem 3rem}
+.trilho{
+  --larg:min(72vw,300px);
+  display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;
+  padding:14px calc((100% - var(--larg))/2) 22px;
+  scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;
+}
+.trilho::-webkit-scrollbar{display:none}
+.slide{
+  flex:0 0 var(--larg);scroll-snap-align:center;scroll-snap-stop:always;min-width:0;
+  aspect-ratio:4/5;border-radius:22px;overflow:hidden;position:relative;margin:0;
+  border:1px solid rgba(212,175,106,.45);
+  transform:scale(.88);opacity:.55;transition:transform .35s ease,opacity .35s ease,box-shadow .35s;
+  background:linear-gradient(160deg,var(--mocha),var(--cacau));
+}
+.slide.ativo{transform:scale(1);opacity:1;box-shadow:0 18px 40px rgba(0,0,0,.5),0 0 0 3px rgba(212,175,106,.18)}
+.slide img{width:100%;height:100%;object-fit:cover;display:block}
+.slide .vazio{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:20px;color:var(--ouro);font-family:var(--display);font-size:1.3rem}
+.slide .vazio svg{width:44px;height:44px;opacity:.8}
+.slide .vazio small{font-family:var(--texto);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;opacity:.7;font-weight:300}
+.slide figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 14px;background:linear-gradient(transparent,rgba(30,17,10,.9));font-family:var(--display);font-size:1.15rem;text-align:center}
+.ctrl{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:4px}
+.seta{width:46px;height:46px;border-radius:50%;border:1px solid var(--ouro);background:transparent;color:var(--ouro);display:grid;place-items:center;cursor:pointer;transition:background .2s,color .2s}
+.seta:hover{background:var(--ouro);color:var(--cacau)}
+.seta svg{width:20px;height:20px}
+.pontos{display:flex;gap:8px}
+.pontos button{width:8px;height:8px;padding:0;border-radius:50%;border:0;background:rgba(212,175,106,.3);cursor:pointer;transition:all .25s}
+.pontos button.ativo{background:var(--ouro);width:22px;border-radius:8px}
+.dica{text-align:center;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;opacity:.55;margin-top:14px}
+
+/* o que faço */
+.fundo-mocha{background:linear-gradient(180deg,var(--cacau-fundo),var(--cacau) 20%,var(--cacau) 80%,var(--cacau-fundo))}
+.tipos{display:grid;grid-template-columns:1fr 1fr;gap:12px;list-style:none;margin:0;padding:0}
+.tipos li{padding:20px 14px;text-align:center;border:1px solid rgba(212,175,106,.35);border-radius:16px;min-width:0}
+.tipos li:last-child{grid-column:1/-1}.tipos h3{font-size:1.4rem;color:var(--ouro-claro)}
+.tipos p{margin:.35rem 0 0;font-size:.85rem;opacity:.8;line-height:1.45}
+
+/* sobre */
+.sobre{display:grid;gap:1.4rem;text-align:center}
+.sobre .selo{width:112px;height:112px;margin:0 auto;border-radius:50%;display:grid;place-items:center;border:1px solid var(--ouro);background:radial-gradient(circle at 35% 30%,var(--mocha),var(--cacau));font-family:var(--display);font-size:3rem;color:var(--ouro-claro);box-shadow:0 0 0 6px rgba(212,175,106,.12);overflow:hidden}
+.sobre .selo img{width:100%;height:100%;object-fit:cover}
+.sobre p{margin:0;max-width:44ch;margin-inline:auto}
+.sobre .frase{font-family:var(--display);font-style:italic;font-size:1.6rem;line-height:1.25;color:var(--ouro-claro)}
+
+/* orçamento */
+.orcamento{text-align:center;padding-block:4rem}
+.caixa{border:1px solid var(--ouro);border-radius:26px;padding:2.4rem 1.4rem;background:radial-gradient(ellipse at 50% 0%,rgba(212,175,106,.16),transparent 65%),var(--cacau);position:relative}
+.caixa::before{content:"";position:absolute;inset:6px;border:1px solid rgba(212,175,106,.3);border-radius:20px;pointer-events:none}
+.caixa h2{font-size:2.4rem;line-height:1.05;margin:.6rem 0 1rem}
+.caixa p{margin:0 auto 1.6rem;max-width:30ch;opacity:.9}
+.passos{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin:0 0 1.6rem;padding:0;list-style:none;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ouro)}
+
+/* rodapé */
+footer{text-align:center;padding-block:2.4rem calc(6.5rem + env(safe-area-inset-bottom,0px));font-size:.85rem}
+footer .marca{display:block;font-size:1.4rem;margin-bottom:.4rem}
+footer a.insta{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--ouro-claro);margin:.8rem 0;font-weight:400;letter-spacing:.06em}
+footer a.insta svg{width:20px;height:20px}
+footer small{display:block;opacity:.55;letter-spacing:.1em}
+
+/* whatsapp flutuante */
+.zap{position:fixed;z-index:40;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));width:62px;height:62px;border-radius:50%;background:var(--zap);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.5),0 0 0 2px rgba(240,216,150,.85);animation:pulsa 2.6s ease-out infinite}
+.zap svg{width:34px;height:34px;fill:#fff}
+.zap:focus-visible{outline:3px solid var(--ouro-claro);outline-offset:3px}
+@keyframes pulsa{0%{box-shadow:0 8px 24px rgba(0,0,0,.5),0 0 0 2px rgba(240,216,150,.85),0 0 0 0 rgba(37,211,102,.55)}70%,100%{box-shadow:0 8px 24px rgba(0,0,0,.5),0 0 0 2px rgba(240,216,150,.85),0 0 0 18px rgba(37,211,102,0)}}
+
+@media (min-width:700px){.trilho{--larg:340px}.tipos{grid-template-columns:repeat(4,1fr)}.wrap{max-width:820px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+
+<header class="topo">
+  <nav class="wrap" aria-label="Principal">
+    <a class="marca" href="#inicio" aria-label="Olliver Cakes, início"><img class="logo" src="imagens/logo.jpg" alt="" width="38" height="38"><span class="ouro">OLLIVER CAKES</span></a>
+    <ul>
+      
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#orcamento">Orçamento</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="inicio" style="padding-bottom:3rem">
+    <div class="wrap">
+      <span class="rotulo">Cakes Premium Confectionery</span>
+      <h1 class="ouro">OLLIVER</h1>
+      <p class="sub">Criando experiências memoráveis</p>
+      <p class="desc">Bolos autorais e experiências únicas · Imperatriz, MA</p>
+      <span class="rotulo" style="margin:2.8rem 0 1.6rem">Inspirações</span>
+    </div>
+    <div class="trilho" id="trilho" tabindex="0" aria-label="Fotos dos bolos, deslize para os lados"></div>
+    <div class="wrap">
+      <p class="nota">Algumas ideias para te inspirar. Gostou? Faça seu orçamento comigo.</p>
+      <a class="btn btn-ouro" id="cta-topo" href="#" target="_blank" rel="noopener">Faça seu orçamento comigo</a>
+    </div>
+  </section>
+
+  <section class="fundo-mocha">
+    <div class="wrap">
+      <div class="cab"><span class="rotulo">O que preparo</span><h2 class="ouro">Do clássico ao autoral</h2></div>
+      <ul class="tipos">
+        <li><h3>Bolos</h3><p>Autorais, em buttercream, com acabamento sob medida</p></li>
+        <li><h3>Doces</h3><p>Finos e delicados para a mesa</p></li>
+        <li><h3>Sobremesas</h3><p>Para fechar a celebração</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <div class="wrap sobre">
+      <div class="cab" style="margin:0"><span class="rotulo">Sobre</span><h2 class="ouro">Quem faz os bolos</h2></div>
+      <div class="selo" id="selo" aria-hidden="true">O</div>
+      <p class="frase">“Cada bolo conta a história de quem o recebe.”</p>
+      <p>Sou o Olliver, confeiteiro em Imperatriz, no Maranhão. Crio bolos autorais em buttercream, pensados do sabor ao acabamento, para que cada encomenda vire uma experiência única e memorável.</p>
+      <p>Trabalho com encomendas e cada pedido é feito sob medida.</p>
+    </div>
+  </section>
+  <hr class="filete">
+
+  <section class="orcamento" id="orcamento">
+    <div class="wrap">
+      <div class="caixa">
+        <span class="rotulo">Encomendas</span>
+        <h2 class="ouro">Faça seu orçamento comigo</h2>
+        <p>Os orçamentos são feitos pelo WhatsApp. Conte a data, o tamanho e a ideia do seu bolo.</p>
+        <ul class="passos"><li>Conversa</li><li>Orçamento</li><li>Encomenda</li></ul>
+        <a class="btn btn-ouro" id="cta-orc" href="#" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span class="marca ouro">OLLIVER</span>
+  <div>Cakes Premium Confectionery</div>
+  <div>Imperatriz · Maranhão</div>
+  <a class="insta" href="https://www.instagram.com/ollivercakess" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+    @ollivercakess
+  </a>
+  <small>Bolos autorais · Experiências únicas</small>
+</footer>
+
+<a class="zap" id="zap" href="#" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.003 3C8.83 3 3 8.826 3 15.994c0 2.292.6 4.53 1.737 6.5L3 29l6.68-1.708a12.97 12.97 0 0 0 6.318 1.62h.005C23.17 28.912 29 23.086 29 15.92 29 8.826 23.17 3 16.003 3zm0 23.65h-.004a10.7 10.7 0 0 1-5.455-1.494l-.39-.232-3.964 1.013 1.058-3.866-.254-.397a10.64 10.64 0 0 1-1.63-5.68c0-5.9 4.8-10.7 10.7-10.7 2.858 0 5.543 1.115 7.563 3.14a10.62 10.62 0 0 1 3.13 7.567c-.003 5.9-4.803 10.65-10.754 10.65zm5.87-7.99c-.322-.161-1.904-.94-2.2-1.047-.295-.108-.51-.161-.725.161-.215.322-.832 1.047-1.02 1.262-.188.215-.376.242-.698.08-.322-.16-1.36-.5-2.59-1.597-.957-.854-1.603-1.908-1.79-2.23-.188-.322-.02-.496.141-.656.145-.144.322-.376.483-.564.16-.188.215-.322.322-.537.108-.215.054-.403-.027-.564-.08-.161-.725-1.747-.993-2.392-.262-.628-.528-.543-.725-.553l-.617-.01c-.215 0-.564.08-.859.403-.295.322-1.128 1.101-1.128 2.686s1.155 3.116 1.316 3.33c.161.215 2.273 3.47 5.507 4.866.77.332 1.37.53 1.838.678.772.246 1.475.211 2.03.128.62-.092 1.904-.778 2.173-1.53.269-.752.269-1.396.188-1.53-.08-.135-.295-.215-.617-.376z"/></svg>
+</a>
+
+<script>
+/* ===== CONFIGURAÇÃO — edite aqui ===== */
+// Número com código do país e DDD, só dígitos. Ex.: 5599912345678
+var WHATSAPP = "55XXXXXXXXXXX";
+var MENSAGEM = "Olá, Olliver! Vim pelo site e gostaria de fazer um orçamento.";
+
+// Fotos do carrossel. Coloque o endereço da imagem em "src". Sem src, aparece um espaço reservado.
+var FOTOS = [
+  { src: "imagens/bolo1.jpg", legenda: "Bolo rosa com flores em buttercream" },
+  { src: "imagens/bolo2.jpg", legenda: "Bolo de dois andares com figos e uvas" },
+  { src: "imagens/bolo3.jpg", legenda: "Bolo vermelho com rosas em buttercream" },
+  { src: "imagens/bolo4.jpg", legenda: "Bolo retangular com morangos e velas" },
+  { src: "imagens/bolo5.jpg", legenda: "Bolo coração rosa com laços" }
+];
+
+// Foto do Olliver para a seção "Sobre" (opcional).
+var FOTO_PERFIL = "";
+/* ====================================== */
+
+(function(){
+  var link = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(MENSAGEM);
+  ["cta-topo","cta-orc","zap"].forEach(function(id){ document.getElementById(id).href = link; });
+
+  if (FOTO_PERFIL) {
+    var s = document.getElementById("selo");
+    s.innerHTML = '<img alt="Olliver, confeiteiro" src="' + FOTO_PERFIL + '">';
+  }
+
+  var trilho = document.getElementById("trilho");
+  var icone = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M4 20h16M6 20v-6h12v6M7 14c0-2 1.5-3 5-3s5 1 5 3M12 11V8M12 8c-1-1-1-2 0-3 1 1 1 2 0 3z"/></svg>';
+
+  // Carrossel infinito: 3 cópias da lista; ao parar, volta para a cópia do meio sem o olho perceber.
+  var N = FOTOS.length, COPIAS = N > 1 ? 3 : 1;
+  for (var c = 0; c < COPIAS; c++) {
+    FOTOS.forEach(function(f){
+      var fig = document.createElement("figure");
+      fig.className = "slide";
+      var meio = COPIAS === 1 || c === 1;
+      if (!meio) fig.setAttribute("aria-hidden", "true");
+      if (f.src) {
+        var im = document.createElement("img");
+        im.src = f.src; im.alt = meio ? f.legenda : ""; im.draggable = false;
+        fig.appendChild(im);
+      } else {
+        fig.innerHTML = '<div class="vazio">' + icone + '<span>' + f.legenda + '</span><small>Sua foto aqui</small></div>';
+      }
+      trilho.appendChild(fig);
+    });
+  }
+
+  var slides = trilho.children, atual = 0, tocando = false;
+  var base = COPIAS === 3 ? N : 0;
+
+  function posicao(i){ var s = slides[i]; return s.offsetLeft - (trilho.clientWidth - s.offsetWidth) / 2; }
+  function marcar(i){
+    atual = i;
+    for (var k = 0; k < slides.length; k++) slides[k].classList.toggle("ativo", k === i);
+  }
+  function ir(i){
+    i = Math.max(0, Math.min(slides.length - 1, i));
+    trilho.scrollTo({ left: posicao(i), behavior: "smooth" });
+  }
+  function saltar(i){
+    trilho.style.scrollSnapType = "none";
+    trilho.scrollLeft = posicao(i);
+    marcar(i);
+    requestAnimationFrame(function(){ trilho.style.scrollSnapType = ""; });
+  }
+  function achar(){
+    var centro = trilho.scrollLeft + trilho.clientWidth / 2, melhor = 0, dist = 1e9;
+    for (var k = 0; k < slides.length; k++) {
+      var d = Math.abs(slides[k].offsetLeft + slides[k].offsetWidth / 2 - centro);
+      if (d < dist) { dist = d; melhor = k; }
+    }
+    if (melhor !== atual) marcar(melhor);
+  }
+  function reciclar(){
+    if (COPIAS < 3 || tocando) return;
+    if (atual < N) saltar(atual + N);
+    else if (atual >= 2 * N) saltar(atual - N);
+  }
+  var t, parar;
+  trilho.addEventListener("scroll", function(){
+    cancelAnimationFrame(t); t = requestAnimationFrame(achar);
+    clearTimeout(parar); parar = setTimeout(reciclar, 150);
+  }, { passive: true });
+  trilho.addEventListener("touchstart", function(){ tocando = true; }, { passive: true });
+  trilho.addEventListener("touchend", function(){ tocando = false; clearTimeout(parar); parar = setTimeout(reciclar, 200); }, { passive: true });
+  trilho.addEventListener("keydown", function(e){
+    if (e.key === "ArrowLeft") { e.preventDefault(); ir(atual - 1); }
+    if (e.key === "ArrowRight") { e.preventDefault(); ir(atual + 1); }
+  });
+
+  function centrar(){ saltar(base); }
+  centrar();
+  window.addEventListener("load", centrar);
+})();
+</script>
+
+</body></html>
