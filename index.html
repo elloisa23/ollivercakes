@@ -40,9 +40,9 @@ h1,h2,h3{font-family:var(--display);font-weight:500;margin:0;text-wrap:balance}
 .topo{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(30,17,10,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(212,175,106,.25)}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--cacau-fundo)}
 .topo nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:12px}
-.marca{font-family:var(--display);font-size:1.1rem;letter-spacing:.12em;white-space:nowrap;text-decoration:none;font-weight:600}
-.marca{display:inline-flex;align-items:center;gap:8px}.logo{width:38px;height:38px;flex:none;border-radius:10px;object-fit:cover;border:1px solid rgba(212,175,106,.55)}.topo nav{gap:8px}.topo ul{display:flex;gap:12px;list-style:none;margin:0;padding:0}
-.topo ul a{text-decoration:none;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--creme);opacity:.85;padding:6px 0;border-bottom:1px solid transparent}
+.marca{font-family:var(--display);font-size:clamp(.8rem,3.5vw,.95rem);letter-spacing:.08em;white-space:nowrap;text-decoration:none;font-weight:600}
+.marca{display:inline-flex;align-items:center;gap:8px}.logo{height:36px;width:auto;flex:none;display:block}.topo nav{gap:8px}.topo ul{display:flex;gap:10px;list-style:none;margin:0;padding:0}
+.topo ul a{text-decoration:none;font-size:.64rem;letter-spacing:.08em;white-space:nowrap;text-transform:uppercase;color:var(--creme);opacity:.85;padding:6px 0;border-bottom:1px solid transparent}
 .topo ul a:hover,.topo ul a:focus-visible{border-color:var(--ouro);color:var(--ouro-claro)}
 
 /* hero */
@@ -143,7 +143,7 @@ footer small{display:block;opacity:.55;letter-spacing:.1em}
 
 <header class="topo">
   <nav class="wrap" aria-label="Principal">
-    <a class="marca" href="#inicio" aria-label="Olliver Cakes, início"><img class="logo" src="imagens/logo.jpg" alt="" width="38" height="38"><span class="ouro">OLLIVER CAKES</span></a>
+    <a class="marca" href="#inicio" aria-label="Olliver Cakes, início"><img class="logo" src="imagens/logo.png" alt="" height="36"><span class="ouro">OLLIVER CAKES</span></a>
     <ul>
       
       <li><a href="#sobre">Sobre</a></li>
@@ -170,7 +170,7 @@ footer small{display:block;opacity:.55;letter-spacing:.1em}
 
   <section class="fundo-mocha">
     <div class="wrap">
-      <div class="cab"><span class="rotulo">Meu cardápio</span><h2 class="ouro">Do clássico ao autoral</h2></div>
+      <div class="cab"><span class="rotulo">O que preparo</span><h2 class="ouro">Do clássico ao autoral</h2></div>
       <ul class="tipos">
         <li><h3>Bolos</h3><p>Autorais, em buttercream, com acabamento sob medida</p></li>
         <li><h3>Doces</h3><p>Finos e delicados para a mesa</p></li>
@@ -181,7 +181,7 @@ footer small{display:block;opacity:.55;letter-spacing:.1em}
 
   <section id="sobre">
     <div class="wrap sobre">
-      <div class="cab" style="margin:0"><span class="rotulo">Sobre</span><h2 class="ouro">Um pouco sobre mim</h2></div>
+      <div class="cab" style="margin:0"><span class="rotulo">Sobre</span><h2 class="ouro">Quem faz os bolos</h2></div>
       <div class="selo" id="selo" aria-hidden="true">O</div>
       <p class="frase">“Cada bolo conta a história de quem o recebe.”</p>
       <p>Sou o Olliver, confeiteiro em Imperatriz, no Maranhão. Crio bolos autorais em buttercream, pensados do sabor ao acabamento, para que cada encomenda vire uma experiência única e memorável.</p>
